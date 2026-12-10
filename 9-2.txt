@@ -19,7 +19,7 @@ proxies:
     plugin: obfs
     plugin-opts:
       mode: http
-      host: 1abf077646.m.ctrip.com
+      host: 26ec2974cc.m.ctrip.com
 
   - name: "🇯🇵 日本实验性 IEPL 专线 1"
     type: ss
@@ -30,7 +30,7 @@ proxies:
     plugin: obfs
     plugin-opts:
       mode: http
-      host: 1abf077646.m.ctrip.com
+      host: 26ec2974cc.m.ctrip.com
 
   - name: "🇸🇬 新加坡实验性 IEPL 专线 1"
     type: ss
@@ -41,7 +41,7 @@ proxies:
     plugin: obfs
     plugin-opts:
       mode: http
-      host: 1abf077646.m.ctrip.com
+      host: 26ec2974cc.m.ctrip.com
 
   - name: "🇺🇸 美国实验性 IEPL 专线 1"
     type: ss
@@ -52,7 +52,7 @@ proxies:
     plugin: obfs
     plugin-opts:
       mode: http
-      host: 1abf077646.m.ctrip.com
+      host: 26ec2974cc.m.ctrip.com
 
 proxy-groups:
 
